@@ -220,9 +220,20 @@ export function Footer() {
         </div>
         
         {/* Copyright */}
-        <div className="mt-8 md:mt-12 pt-6 md:pt-8 border-t border-sage-200/30 text-center text-sm md:text-base text-sage-600 font-light">
+        <div className="mt-8 md:mt-12 pt-6 md:pt-8 border-t border-sage-200/30 text-center text-sm md:text-base text-sage-600 font-light space-y-1">
           <p>
             &copy; {year} Tinkerbell. {locale === 'el' ? 'Με επιφύλαξη παντός δικαιώματος' : 'All rights reserved'}.
+          </p>
+          <p className="text-xs text-sage-500">
+            Built by{' '}
+            <a
+              href="https://www.dimitrispalamidas.com"
+              target="_blank"
+              rel="noopener"
+              className="underline-offset-4 hover:underline hover:text-sage-800 transition-colors"
+            >
+              Dimitris Palamidas
+            </a>
           </p>
         </div>
       </div>
